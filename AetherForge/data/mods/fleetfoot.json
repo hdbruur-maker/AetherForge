@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "fleetfoot",
+  "name": "Fleetfoot Boots",
+  "version": "1.0.0",
+  "description": "A small movement boost for the starter dungeon.",
+  "player": {
+    "move_speed": 220.0,
+    "dash_cooldown": 0.4
+  }
+}
